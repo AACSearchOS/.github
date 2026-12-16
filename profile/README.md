@@ -2,6 +2,8 @@
   <img src="https://raw.githubusercontent.com/AACSearchOS/.github/main/assets/cover.png" alt="AACSearch" width="100%">
 </p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/AACSearchOS/.github/main/assets/mark.png" alt="Логотип AACSearch" width="56" height="56"></p>
+
 <h1 align="center">AACSearch Search&nbsp;OS</h1>
 <p align="center"><strong>Умный поиск для интернет-магазинов, сайтов и приложений</strong></p>
 
