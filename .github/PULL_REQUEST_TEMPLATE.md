@@ -1,11 +1,11 @@
-## What changed
+## Что изменилось
 
-<!-- State the product behavior or contract affected. -->
+<!-- Какую задачу решает изменение и какой компонент AACSearch затронут? -->
 
-## Evidence
+## Как проверили
 
-<!-- List the checks run and their results. Mark live integration and production checks separately. -->
+<!-- Укажите команды и фактический результат. Отдельно отметьте, что проверено локально, в интеграции и на действующей системе. Используйте вымышленные данные. -->
 
-## Release impact
+## Что учесть при выпуске
 
-<!-- Note compatibility, migration, security, and documentation implications when relevant. -->
+<!-- Если применимо, опишите совместимость API и SDK, права организаций, миграцию данных, обновление документации и откат. Не добавляйте ключи, данные клиентов и закрытые ссылки. -->
