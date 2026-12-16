@@ -7,13 +7,20 @@ body:
     attributes:
       label: Область
       options:
-        - API платформы
-        - Поисковый движок
-        - Внутренний шлюз
-        - 1С-Битрикс
-        - PrestaShop
-        - Diafan CMS
-        - Документация или SDK
+        - Поисковая выдача и фильтры
+        - AACSearch Platform — консоль и доступ
+        - Customer API и индексация
+        - AACSearch Engine
+        - AACSearch Engine Gateway
+        - Виджет и адаптер InstantSearch
+        - SDK для JavaScript и TypeScript
+        - SDK для PHP
+        - AACSearch CLI
+        - AACSearch для 1С-Битрикс
+        - AACSearch для PrestaShop
+        - AACSearch для Diafan CMS
+        - Документация и примеры
+        - Инфраструктура и запуск
         - Другое
     validations:
       required: true
@@ -28,7 +35,11 @@ body:
     id: reproduce
     attributes:
       label: Как воспроизвести?
-      description: Приведите короткий пример без конфиденциальных данных.
+      description: Используйте вымышленные данные. Для ошибки поиска укажите запрос, фильтры и пример документа.
+      placeholder: |
+        1. Добавить тестовый товар «Смеситель» по цене 4 900 ₽ и дождаться индексации.
+        2. Ввести «смеситель» и выбрать цену до 5 000 ₽.
+        3. Сравнить выдачу и количество товаров в фильтре.
     validations:
       required: true
   - type: input
